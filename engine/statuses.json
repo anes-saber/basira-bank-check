@@ -1,0 +1,34 @@
+[
+ {
+  "account": "client_1",
+  "status": "VERIFY NOW"
+ },
+ {
+  "account": "client_2",
+  "status": "VERIFY NOW"
+ },
+ {
+  "account": "client_3",
+  "status": "VERIFY NOW"
+ },
+ {
+  "account": "client_4",
+  "status": "WATCH"
+ },
+ {
+  "account": "client_5",
+  "status": "WATCH"
+ },
+ {
+  "account": "client_6",
+  "status": "SAFE"
+ },
+ {
+  "account": "client_7",
+  "status": "SAFE"
+ },
+ {
+  "account": "client_8",
+  "status": "SAFE"
+ }
+]
